@@ -44,14 +44,6 @@ Saya Daffa, Junior Web Fullstack Developer. Salam Kenal !
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
 </p>
 
-### Development Environment
-<p>
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Laragon-006CBE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</p>
-
 ### Game Development
 <p>
   <img src="https://img.shields.io/badge/Unity-000?style=for-the-badge&logo=unity&logoColor=white"/>
